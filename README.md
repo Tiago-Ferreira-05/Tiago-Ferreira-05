@@ -15,6 +15,4 @@ These are university projects I made with teammates. I'd do parts of them differ
 - [Overlay network](https://github.com/Tiago-Ferreira-05/overlay-network-rci): a peer-to-peer node that passes messages between computers and finds a new route when a link fails (C, TCP/UDP sockets).
 - [QPSK radio receiver](https://github.com/Tiago-Ferreira-05/sdr-qpsk-receiver): decodes a signal sent over the air by an ADALM-Pluto radio (GNU Radio).
 
-**Tools:** Python, C, Java, MATLAB/Simulink, ROS 2, GNU Radio, Git, Linux
-
 If you're working on something interesting or ambitious, don't hesitate to shoot me a message on [LinkedIn](https://www.linkedin.com/in/tiago-ferreira-b34a84352) (I still answer them myself).
