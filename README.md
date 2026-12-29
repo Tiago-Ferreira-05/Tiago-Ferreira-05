@@ -2,9 +2,9 @@
 
 I'm doing my MSc in Electrical and Computer Engineering at Instituto Superior Técnico, in Lisbon, specialising in Control, Robotics and AI. I'm also a teaching assistant in Circuit Analysis.
 
-Like most engineering students, I've lost more hours than I'd like to admit to formatting reports, chasing stupid bugs and fighting interfaces that seem designed to annoy people. These days AI takes a lot of that boring work off my hands, giving me back time to think about the actual problems and focus mainly on the architecture of the solution. I'd like that to become normal in any job, so that people lose fewer days to busywork and spend more of them on ideas. That would make the road from an idea to something real much shorter.
+Like most engineering students, I've lost more hours than I'd like to admit to formatting reports, chasing stupid bugs and fighting interfaces that seem designed to annoy people. These days AI takes a lot of that boring work off my hands, giving me back time to think about the actual problems and focus mainly on the architecture of the solution. I'd like that to become normal in any job, so that people lose fewer days to busywork and spend more of them on ideas.
 
-For now, AI does most of this inside a computer, while plenty of work still happens outside of it, in the "real world" (whatever that means). Robots are the way AI gets there, which explains my choice of specialisation.
+AI can make the road from an idea to something real much shorter. For now, most of it is done inside a computer, while plenty of work still happens outside of it, in the "real world" (whatever that means). Robots are the way AI gets there, which helps to explain my choice of specialisation.
 
 ## Some things I've made
 
