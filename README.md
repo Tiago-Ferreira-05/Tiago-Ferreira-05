@@ -13,6 +13,6 @@ These are university projects I made with teammates. I'd do parts of them differ
 - [EKF-SLAM on a TurtleBot3](https://github.com/Tiago-Ferreira-05/Project_Autonomous_Systems): the robot maps visual markers and locates itself using a camera and wheel odometry (ROS 2, Python).
 - [MindSight stress classifier](https://github.com/Tiago-Ferreira-05/mindsight-ml): machine-learning models trained on the public WESAD dataset, with a local server for our wristband prototype (Python, scikit-learn).
 - [Overlay network](https://github.com/Tiago-Ferreira-05/overlay-network-rci): a peer-to-peer node that passes messages between computers and finds a new route when a link fails (C, TCP/UDP sockets).
-- [QPSK radio receiver](https://github.com/Tiago-Ferreira-05/sdr-qpsk-receiver): decodes a signal sent over the air by an ADALM-Pluto radio (GNU Radio).
+- [QPSK radio receiver](https://github.com/Tiago-Ferreira-05/sdr-qpsk-receiver): receives a signal sent over the air by an ADALM-Pluto radio (GNU Radio).
 
 If you're working on something interesting or ambitious, don't hesitate to shoot me a message on [LinkedIn](https://www.linkedin.com/in/tiago-ferreira-b34a84352) (I still answer them myself).
