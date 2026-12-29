@@ -1,10 +1,14 @@
-# Tiago Ferreira
+# Hi, I'm Tiago
 
-I'm an MSc student in Electrical and Computer Engineering at Instituto Superior Técnico, Lisbon, specialising in Control, Robotics and AI. I'm also a teaching assistant in Circuit Analysis.
+I'm doing my MSc in Electrical and Computer Engineering at Instituto Superior Técnico, in Lisbon, specialising in Control, Robotics and AI. I'm also a teaching assistant in Circuit Analysis.
 
-## Projects
+Like most engineering students, I've lost more hours than I'd like to admit to formatting reports, chasing stupid bugs and fighting interfaces that seem designed to annoy people. These days AI takes a lot of that boring work off my hands, giving me back time to think about the actual problems and focus mainly on the architecture of the solution. I'd like that to become normal in any job, so that people lose fewer days to busywork and spend more of them on ideas. That would make the road from an idea to something real much shorter.
 
-Below is a selection of projects that my teammates and I developed during our degree, and that we chose to make public.
+For now, AI does most of this inside a computer, while plenty of work still happens outside of it, in the "real world" (whatever that means). Robots are the way AI gets there, which explains my choice of specialisation.
+
+## Some things I've made
+
+These are university projects I made with teammates. I'd do parts of them differently today, which I take as a good sign, but have a look around if you're curious.
 
 - [EKF-SLAM on a TurtleBot3](https://github.com/Tiago-Ferreira-05/Project_Autonomous_Systems): the robot maps visual markers and locates itself using a camera and wheel odometry (ROS 2, Python). While markers were in view, its trajectory error was 0.11 m, against 0.50 m for odometry alone.
 - [MindSight stress classifier](https://github.com/Tiago-Ferreira-05/mindsight-ml): machine-learning models trained on the public WESAD dataset, with a local server for our wristband prototype (Python, scikit-learn). ROC-AUC was 0.89 on WESAD participants left out of training.
@@ -13,4 +17,4 @@ Below is a selection of projects that my teammates and I developed during our de
 
 **Tools:** Python, C, Java, MATLAB/Simulink, ROS 2, GNU Radio, Git, Linux
 
-[LinkedIn](https://www.linkedin.com/in/tiago-ferreira-b34a84352)
+If you're working on something interesting or ambitious, don't hesitate to shoot me a message on [LinkedIn](https://www.linkedin.com/in/tiago-ferreira-b34a84352) (I still answer them myself).
