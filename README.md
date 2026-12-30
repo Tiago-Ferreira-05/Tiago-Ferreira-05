@@ -11,6 +11,7 @@ AI can make the road from an idea to something real much shorter. For now, most 
 These are university projects I made with teammates. I'd do parts of them differently today, which I take as a good sign, but have a look around if you're curious.
 
 - [EKF-SLAM on a TurtleBot3](https://github.com/Tiago-Ferreira-05/Project_Autonomous_Systems): the robot maps visual markers and locates itself using a camera and wheel odometry (ROS 2, Python).
+- [Image captioning](https://github.com/Tiago-Ferreira-05/image-captioning): neural networks that describe a photo in one sentence, comparing a GRU with a Transformer (PyTorch).
 - [MindSight stress classifier](https://github.com/Tiago-Ferreira-05/mindsight-ml): machine-learning models trained on the public WESAD dataset, with a local server for our wristband prototype (Python, scikit-learn).
 - [Overlay network](https://github.com/Tiago-Ferreira-05/overlay-network-rci): a peer-to-peer node that passes messages between computers and finds a new route when a link fails (C, TCP/UDP sockets).
 - [QPSK radio receiver](https://github.com/Tiago-Ferreira-05/sdr-qpsk-receiver): receives a signal sent over the air by an ADALM-Pluto radio (GNU Radio).
